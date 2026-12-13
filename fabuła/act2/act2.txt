@@ -1,0 +1,13 @@
+Następuje poniedziałek przychodzisz do szkoły w poszukiwaniu {number} osób do
+projektu, postanawiasz udać się gdzieś, gdzie znajdziesz kogoś:
+
+1) idź do bufetu
+   mandi.txt
+2) idź na palarnie
+   palarnia.txt
+3) idź do kibla
+   kibel.txt
+4) idź do sali 115
+   sala_115.txt
+
+

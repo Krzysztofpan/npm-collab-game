@@ -1,0 +1,40 @@
+jeśli gracz wybierze tą opcję nie mając mikiego, ani
+nie odbierając zadania od mandarynki:
+
+    Sala jest zamknięta
+
+
+miki i zadanie od mandarynki:
+Sala jest otwarta
+
+    W środku znajdujesz świnkę skarbonkę, wiesz, że tam
+    napewno znajdziesz jakieś środki na bułkę dla mandiego
+
+    1) rozbij świnie:
+        walka_nauczyciel.txt
+
+    2) wyjdź z sali
+
+    
+miki i brak zadania od mandiego:
+
+    Sala zamknięta
+
+    1) "Miki weź wyważ te drzwi"
+
+       Miki wyważa drzwi, ze środka wydobywa się
+       straszny smród, TO PROFESOR ŻYLINA
+       Player: "Profesorze żylina co pan tutaj robi"
+       Profesor Żylina: "A co ty nie wiedziałeś, że legendy nigdy
+        nie umierają haha"
+       Player: "Profesorze potrzebujemy pańskiej pomocy, brakuje nam 1 osoby do projektu"
+       Profesor Żylina: "A to dobrze się składa, gdyż właśnie testuje mojego nowego llm'a 
+       matrixa 2.0, będzie na was czekał w sali, także zbierajcie się na lekcje"
+
+       Profesor to człowiek o wielkim sercu, dlatego niczego nie chcę w zamian za swoją
+       pomoc.
+
+
+
+    2) "Wróc do holu"
+

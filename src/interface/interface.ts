@@ -1,30 +1,76 @@
+import { createInitialGameState } from './../gameState.ts';
+
 import readlineSync from "readline-sync";
 
-let currentLocation = "Nabrzeże";
-let playerPŻ = 8;
 
-while (true) {
-  displayTitle(currentLocation, playerPŻ);
-  console.log(
-    "[i] Postać i plecak  [z] Zadania  [s] Zapisz  [w] Wczytaj  [q] Wyjdź",
-  );
-  let input: string = readlineSync.question("Wybierz opcje: ");
-  console.log(`Wybrano opcje: ${input}`);
+import type { GameState } from '../types/GameState.d.ts';
+import { displayDialog, log } from '../helpers.ts';
+import type { Option } from '../types/action.d.ts';
+
+let playerName: string = readlineSync.question("Podaj nazwę gracza: ");
+
+export const gameState: GameState = createInitialGameState(playerName)
+
+
+const gameChoosenOption = (): Option => {
+    let selectedOption
+    if(gameState.currentDialog.possibilities.length === 1) {
+      selectedOption=0
+    } else {
+      gameState.currentDialog.possibilities.forEach((possibility, i) => {
+        log(`${i+1}: ${possibility.info}`);
+      })
+      const input: number = parseInt(readlineSync.question("Wybierz opcje: "));
+      selectedOption=input-1
+    }
+   
+    const choosenChoice = gameState.currentDialog.possibilities[selectedOption] 
+
+    if(choosenChoice.consequencses?.res) {
+      log(choosenChoice.consequencses.res)
+    }
+
+    return choosenChoice
 }
 
-function displayTitle(currentLocation: string, playerPŻ: number) {
-  console.log(`PORT / ${currentLocation} | PŻ: ${playerPŻ}/8`);
+const updatedGameAfterAction = (consequencses:  NonNullable<Option['consequencses']>) => {
+    const {gameState: updatedGameState, info} = consequencses.action()
+    
+    for(const key of Object.keys(updatedGameState)) {
+      if(Array.isArray(gameState[key])) {
+        gameState[key].push(updatedGameState[key])
+        gameState[key] = gameState[key].flat()
+        continue 
+      }
+      gameState[key] = updatedGameState[key]
+    }
+
+    log(info); 
 }
 
-//   console.log("Latarnia na Mewiej Wyspie");
-//   console.log("");
-//   console.log("PORT / Nabrzeże | PŻ: 8/8");
-//   console.log("Przy pomoście czeka Latarnik. Obok niego stoi skrzynia.");
-//   console.log("Cel: Porozmawiaj z miejscowym NPC.");
-//   console.log("1. Porozmawiaj: Latarnik");
-//   console.log("2. Otwórz skrzynię");
-//   console.log("3. Idź: Magazyn");
-//   console.log("4. Idź: Podnóże");
-//   console.log(
-//     "[i] Postać i plecak  [z] Zadania  [s] Zapisz  [w] Wczytaj  [q] Wyjdź",
-//   );
+const startGame = () => {
+  while (true && gameState.currentDialog) {
+
+    log(gameState.currentDialog.title ?? null);
+    
+    displayDialog(gameState.currentDialog.description)
+  
+    const choosenChoice = gameChoosenOption()
+
+    if(choosenChoice.consequencses) {
+      updatedGameAfterAction(choosenChoice.consequencses)
+    }
+
+    if(choosenChoice.nextDialog) {
+
+      gameState.currentDialog = choosenChoice.nextDialog()
+  
+    } else {
+      break
+    }
+
+  }
+}
+
+startGame()
+

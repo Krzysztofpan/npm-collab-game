@@ -1,0 +1,33 @@
+Rozbiłeś świnie w środku znalazłeś 8.50 zł idealnie na bułkę dla mandiego,
+ale narobiłeś sporo hałasu, który ktoś usłyszał
+
+Pani Róża: "Co tu się wyprawia, czy ty zbiłeś świnkę i ukradłeś
+z niej pieniądze, o nie, nie puszczę ci tego płazem"
+
+
+
+jeśli jesteś z mikim:
+
+    Miki: "Szarżaaaa"
+
+    Miki zszarżował panią wypychając ją z klasy,
+    a potem oboje uciekliście na lekcje do pana Łachim'a Smoka
+
+
+Jeśli bez mikiego:
+   
+    Walka z panią różą, jeśli wypiłeś
+    piwo od rysia to wygrywasz, jeśli nie 
+    walka kończy się przegraną
+
+
+    if przegrana:
+
+    "Pani róża pokonuje cię, a za twój haniebny czyn
+    zostajesz wyrzucony ze szkoły, a świnia sni 
+    ci się po nocach. Plusy są takie, że już nie musisz przejmowac się projektem z RKZ"
+
+    if wygrana:
+
+       Pokonujesz panią Róże. I masz potrzebne ci pieniądze.
+

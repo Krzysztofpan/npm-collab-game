@@ -1,0 +1,43 @@
+Piszemy własny scenariusz i historię, warunki:
+
+- większa ilość lokacji
+- mechanika walki
+- mechanika podróży po mapie
+- mechanika zadań oraz nagród za zadania
+- mechanika lvl'u
+
+
+
+Fabuła:
+
+
+Piątkowy wieczór, nie byłeś dziś w szkole ze względu na sytuacje zdrowotną,
+dlatego teraz siedzisz w łóżku i pijesz ciepłą herbatkę
+, aż tu nagle dostajesz wiadomość od 
+swojego przyjaciela rabina: 
+Rabin: "Ogólnie to gość od rkz się ostro wkurzył, 
+bo wszyscy oddali mu slopa i kazał nowy projekt zrobić w grupach na za tydzień,
+musi stworzyć grę razem z silnikiem".
+Player: "Nie no chyba już mu do reszty odbiło, jak ja ledwo ogarniam czym jest zmienna XD",
+Rabin: "No, ale powiedział, że grupa która nie zda nie zdaje całej klasy. Chcesz robić ze mną ten projekt?"
+
+
+Rabin całkiem nieźle ogarnia programowanie, ale jest ryzyko, że 
+napierw cię wykorzysta a potem zostawi, wybierz mądrze :)
+
+1) "Pewnie, nic lepszego mi nie pozostało"
+
+
+    Rabin: "Dobra w takim razie poszukaj jeszcze jednej osoby i zbudujemy dream team"
+    Player: "Dobra"
+
+    Nowe zadanie: Znajdź 1 osobę do zespołu
+
+
+2) "Nie dzięki, mam już drużynę"
+
+    Rabin: "Jesteś skończony w dolinie krzemowej"
+
+    Nowe zadanie: Znajdź 2 osoby do projektu
+
+

@@ -1,0 +1,34 @@
+Postanawiasz udac się do kibla, w poszukiwaniu sojusznika:
+
+if już tu byłeś
+   Wchodzisz ponownie do kibla, jedyne co cię spotyka to cały zadymiony kibel
+
+if rabin w ekipie
+
+    Rabin: "Witaj, jak ci idzie szukanie sojusznika"
+
+    Player: "Jeszcze nie znalazłem nikogo"
+
+    if zadanie_od_mandiego:
+
+        Player: "Mandi powiedział że dołączy do nas jak kupię mu bułkę, masz może 8.50zł"
+        Rabin: "Mam, mogę ci dać, ale pamiętaj, że jesteś mi coś winien za to"
+
+        Zyskujesz 8.50zł
+    
+    if not zadanie_od_mandiego:
+        Rabin: "Idź do bufetu, pewnie jest tam mandi, bo to żarłok"
+        Player: " Dobra"
+
+
+
+else rabin not in ekipa
+
+    Rabin: "O to ty, teraz mogę ci wymierzyć sprawiedliwość 
+    za to, że nie chciałeś być w mojej drużnie projektowej"
+
+
+    1) walcz z rabinem
+       walka_z_rabinem.txt
+    2) uciekaj z kibla
+       miki.txt

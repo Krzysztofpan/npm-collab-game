@@ -1,4 +1,33 @@
 {
+  "name": "y",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Krzysztofpan/npm-collab-game#readme",
+  "bugs": {
+    "url": "https://github.com/Krzysztofpan/npm-collab-game/issues"
+  },
+  "imports": {
+    "#*": "./src/*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Krzysztofpan/npm-collab-game.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "app.ts",
+  "directories": {
+    "doc": "docs",
+    "src": "src"
+  },
+  "scripts": {
+    "start": "node app.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  },
   "dependencies": {
     "readline-sync": "^1.4.10"
   }

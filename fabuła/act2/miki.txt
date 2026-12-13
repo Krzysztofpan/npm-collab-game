@@ -1,0 +1,17 @@
+Uciekając z kibla wpadasz na mikiego
+
+Miki: "Jak tam chłopie?"
+
+1) "Miło cię widzieć miki, chciałbys może dołączyć do mojej drużyny na projekt z rkz?"
+
+    Miki: "Pewnie, czemu nie"
+    Player: "Świetnie chodź ze mną poszukamy jeszcze kogos"
+
+    Zyskujesz nowego sojusznika
+    
+2) "Odczep się sterydziarzu"
+
+    Miki: "O ty chultaju"
+
+    Dostajesz w czape od mikiego tracisz 3hp
+

@@ -1,0 +1,34 @@
+Postanawiasz udac się na palarnie, w poszukiwaniu sojusznika:
+
+1) "Porozmawiaj z rysiem"
+
+    
+
+    if drugi raz:
+        if miki:
+           Miki: "o browar"
+           Miki otwiera browara i całego Wypija
+
+           
+        if not miki:
+           Rysia już nie ma, ale pozostawił stojącego browara
+
+    else 
+        Player: "Cześć rysiu, nie chciał byś dołączyć do mojego projektu na rkz"
+        Rysiu: "Nie dzięki, mam już drużynę, a chcesz może browara"
+
+        1) "Jasne, z chęcią go wypije"
+
+            Postanowiłeś wypić browara, twoja siła wzrosła o 3 punkty
+
+        2) "Nie dzięki"
+        
+            Nie bierzesz browara od rysia wracasz do holu
+            
+2) "Wróc do holu szkoły"
+
+
+
+
+    
+

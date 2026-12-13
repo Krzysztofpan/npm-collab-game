@@ -1,0 +1,44 @@
+If pierwsza wizyta
+
+    Postanawiasz udac się do bufetu, w poszukiwaniu sojusznika:
+
+    Player: "O, co ty tu robisz mandarynko"
+    Mandi: "A, wiesz że ja żarłok jestem, przyszedłem sobie coś zjeść"
+
+
+    Player: "Ej, a nie chciał bys może dołączyć do mojej grupy na projekt z rkz?"
+    
+    Mandi: "No jak mi kupisz bułkę to spoko"
+
+    Nowe zadanie: Znajdź pieniądze, aby kupić mandiemu bułkę
+
+    Warunek wykonania zadania:
+        udanie się do sali 115
+        po pieniądze ze świnki lub uzyskanie ich od rabina
+
+
+If  przychodzisz ponownie bez pieniędzy:
+    "nie masz czego tutaj szukać, napierw znajdź pieniądze"
+
+Jeśli masz pieniądze:
+    Jesteś w bufecie podchodzisz do kasy
+    
+    Pani w bufecie: "co dla ciebie"
+
+
+    1. Kup bułkę mandiemu - tylko jeśli rabin false 
+          
+       Wręczasz bułkę mandiemu
+
+       Mandi: "Dzięki za bułkę teraz dołącze do twojej drużyny"
+           
+       Zyskujesz nowego sojusznika
+    
+    2. Kup kawę (ostra siekera) 
+        
+       Wypijasz kawę zyskujez +30 do efektywności
+    
+    3. Kup cole
+       
+       Kupujesz cole i chowasz ją do plecaka
+
